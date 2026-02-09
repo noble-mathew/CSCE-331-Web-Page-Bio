@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Noble Mathew - Web Page Bio | Accessible Computing</title>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#accessibility">Accessibility Interests</a></li>
+                <li><a href="#team">Team Project</a></li>
+                <li><a href="#interests">Interests</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Noble Mathew's Bio</h1>
+    </header>
+
+    <main id="main">
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <div class="profile">
+                <figure>
+                    <img src="picture.jpeg" alt="A photo of Noble Mathew" width="200" height="200">
+                    <figcaption>Photo for class identification</figcaption>
+                </figure>
+            </div>
+            <p>Hi! My name is Noble Mathew and I'm a junior Computer Science major! I have experience as a software engineer at Meta and I will be returning their this upcoming summer with the hopes of building on the things that I was able to learn in my time there. </p>
+        </section>
+
+        <section id="accessibility" aria-labelledby="accessibility-heading">
+            <h2 id="accessibility-heading">Accessibility Interests</h2>
+            <p>I want to help people, including through technology that everyone can use. To this end, I am looking forward to learning more about accessibility and how to make technology more inclusive.</p>
+            <h3>Why This Connects</h3>
+            <ul>
+                <li>I understand why people behave the way they do—which helps design for real users</li>
+                <li>I pick things up quickly, so I'm excited to learn accessibility tools and standards</li>
+                <li>Seeing people succeed in what they work hard for makes me happy—accessible tech removes barriers to that success</li>
+            </ul>
+        </section>
+
+        <section id="interests" aria-labelledby="interests-heading">
+            <h2 id="interests-heading">Interests</h2>
+            <ul>
+                <li>Anime</li>
+                <li>Basketball</li>
+                <li>Soccer</li>
+                <li>Volleyball</li>
+            </ul>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Me</h2>
+            <form action="mailto:nobletm@tamu.edu" method="get" enctype="text/plain">
+                <fieldset>
+                    <label for="name">Your name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Your email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="body" rows="4" required></textarea>
+                    <button type="submit">Send via Email</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="resources" aria-labelledby="resources-heading">
+            <h2 id="resources-heading">Resources</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Resource</th>
+                        <th scope="col">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="https://www.w3.org/WAI/WCAG21/quickref/">WCAG Quick Reference</a></td>
+                        <td>Web Content Accessibility Guidelines</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://tamuiktara.wixsite.com/iktara-3-0/">TAMU Iktara</a></td>
+                        <td>A Bollywood Fusion and Classical dance competition at Texas A&M</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://docs.google.com/document/d/10nTEkUx4IVWT_oC9CfM5BCgIWGQVcWJRhelf6fSZpuw/">Web Page Bio Links</a></td>
+                        <td>Links to all the class bios</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>
